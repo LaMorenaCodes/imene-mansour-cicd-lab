@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.bat
+*.ps1
+report-screenshots/
+browser-done.txt
